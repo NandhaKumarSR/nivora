@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nivora - Premium Home Decor used to elevate your living space. Exclusive collection of luxury vases, lamps, and accents.">
+    <title>Nivora | Elevate Your Space</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/logo.png" type="image/png">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <img src="assets/logo.png" alt="Nivora Logo">
+            </a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#collection">Collection</a>
+                <a href="#about">Our Story</a>
+                <a href="#contact" class="btn-primary-outline">Contact</a>
+            </div>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="fade-in-up">Redefine <span class="text-gold">Luxury</span> Living</h1>
+            <p class="fade-in-up delay-1">Curated masterpieces to transform your home into a sanctuary of elegance.</p>
+            <a href="#collection" class="btn-primary fade-in-up delay-2">View Collection</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </header>
+
+    <section id="collection" class="section collection">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle">Exclusive Edition</span>
+                <h2>The Signature Collection</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="product-grid">
+                <!-- Product 1: Vase (Sold Out) -->
+                <article class="product-card scroll-reveal">
+                    <div class="product-image-container">
+                        <img src="assets/vase.png" alt="Ceramic Artisan Vase">
+                        <div class="overlay">
+                            <span class="badge sold-out">Sold Out</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Serenity Vase</h3>
+                        <p class="price">₹1299.00</p>
+                        <p class="desc">Handcrafted ceramic with a minimalist beige finish.</p>
+                        <a href="https://www.amazon.com/s?k=ceramic+vase+luxury" target="_blank" class="btn-text disabled">View on Amazon &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Product 2: Lamp (Sold Out) -->
+                <article class="product-card scroll-reveal delay-1">
+                    <div class="product-image-container">
+                        <img src="assets/lamp.png" alt="Brass Marble Lamp">
+                        <div class="overlay">
+                            <span class="badge sold-out">Sold Out</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Lumina Brass Lamp</h3>
+                        <p class="price">₹1249.00</p>
+                        <p class="desc">Solid marble base with brushed brass accents.</p>
+                        <a href="https://www.amazon.com/s?k=brass+marble+lamp" target="_blank" class="btn-text disabled">View on Amazon &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Product 3: Pillow (Available) -->
+                <article class="product-card scroll-reveal delay-2">
+                    <div class="product-image-container">
+                        <img src="assets/Japanesebell.jpeg" alt="Japanese Bell">
+                        <div class="overlay">
+                             <!-- Available -->
+                             <span class="badge new">New Arrival</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Japanese Bell</h3>
+                        <p class="price">₹389.00</p>
+                        <p class="desc">This small and exquisite doorbell displays simple beauty and timeless craftsmanship.</p>
+                        <a href="https://www.amazon.com/s?k=japanese+doorbell" target="_blank" class="btn-secondary">Buy on Amazon</a>
+                    </div>
+                </article>
+
+                <!-- Product 4: Sculpture (Sold Out) -->
+                <article class="product-card scroll-reveal delay-3">
+                    <div class="product-image-container">
+                        <img src="assets/sculpture.png" alt="Abstract Metal Sculpture">
+                        <div class="overlay">
+                            <span class="badge sold-out">Sold Out</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Abstract Form No. 4</h3>
+                        <p class="price">₹3999.00</p>
+                        <p class="desc">Limited edition metallic finish sculpture.</p>
+                        <a href="https://www.amazon.com/s?k=abstract+modern+sculpture" target="_blank" class="btn-text disabled">View on Amazon &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section about">
+        <div class="container about-wrapper">
+            <div class="about-text scroll-reveal">
+                <span class="subtitle">Our Philosophy</span>
+                <h2>Artistry in Every Detail</h2>
+                <p>At Nivora, we believe that home decor is not just about filling a space—it's about expression. Each piece in our collection is selected for its uncompromising quality and timeless design.</p>
+                <p>We work with artisans around the globe to bring you items that tell a story.</p>
+            </div>
+            <div class="about-image scroll-reveal delay-1">
+                <!-- Using the lamp image again for context or we could use the vase as a lifestyle shot -->
+                <img src="assets/lamp.png" alt="Interior Design">
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="assets/logo.png" alt="Nivora" class="footer-logo">
+                    <p>Elevating homes, one piece at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Shop</h4>
+                    <a href="#">New Arrivals</a>
+                    <a href="#">Best Sellers</a>
+                    <a href="#">Accessories</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="#">Our Story</a>
+                    <a href="#">Contact</a>
+                    <a href="#">Returns</a>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Inspired</h4>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="button">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Nivora Home Decor. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
